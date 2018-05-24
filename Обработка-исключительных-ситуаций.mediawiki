@@ -30,7 +30,7 @@
 
 === Диаграмма классов  ===
 
-[[Image:KescoLogClassDiagram.png|thumb|right|907px]] 
+[[Image:http://bipbap.ru/wp-content/uploads/2017/10/00-russia-new-year-2017-020117-220x220.jpg|thumb|right|907px]] 
 
 На диаграмме представлены следующие классы: 
 
