@@ -58,7 +58,8 @@
 
 === Диаграмма зависимостей классов  ===
 
-Взаимосвязи классов внутри проекта показаны на диаграмме: [[Image:KescoLogClassDependencies.png]] 
+Взаимосвязи классов внутри проекта показаны на диаграмме: 
+[[https://github.com/Kesco-m/Kesco.WikiImages/blob/master/Kesco.Lib.Log/KescoLogClassDependencies.png]] 
 
 === Работа с модулем в других приложениях  ===
 
