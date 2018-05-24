@@ -29,8 +29,8 @@
 Информация об ошибке в процессе разбора цепочки исключений сохраняется в формате XML. Для формирования текста письма в формате HTML/простого текста с отчетом об ошибке используются XSLT шаблоны, являющиеся встроенными ресурсами проекта: '''Letter.xslt''', '''PlainText.xslt'''. 
 
 === Диаграмма классов  ===
-<img src=":http://bipbap.ru/wp-content/uploads/2017/10/00-russia-new-year-2017-020117-220x220.jpg"/>
-[[Image:|thumb|right|907px]] 
+
+[[https://github.com/Kesco-m/Kesco.WikiImages/blob/master/Kesco.Lib.Log/%D0%A0%D0%B8%D1%81%D1%83%D0%BD%D0%BE%D0%BA1.png]] 
 
 На диаграмме представлены следующие классы: 
 
