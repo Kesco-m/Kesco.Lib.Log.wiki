@@ -185,7 +185,8 @@ public LogicalException( string message, string details, AssemblyName assembly )
 Для работы с модулем регистрации ошибок его требуется инициализировать при старте приложения. Для этого есть публичный метод '''Init'''. При инициализации выполняется настройка параметров SMTP сервера. Названия сборок, разработанных компаниями Атэк-групп, указываются в конструкторе. Настройки должны браться из конфигурационных файлов приложений. 
 
 Инициализация модуля логирования должна выглядеть, например, так (пример для Global.asax): 
-<pre>protected void Application_Start( Object sender, EventArgs e )
+<pre>
+protected void Application_Start( Object sender, EventArgs e )
 {
 	//первоначальная инициализация приложения
 	LogModule log = new LogModule( Settings.appName );
@@ -193,7 +194,7 @@ public LogicalException( string message, string details, AssemblyName assembly )
 	log.OnDispose += new DisposeEventHandler( log_OnDispose );
 	Kesco.Logger.Init( log );
 
-	.....
+	
 }
 </pre>
 :'''public int State{ get; }'''
