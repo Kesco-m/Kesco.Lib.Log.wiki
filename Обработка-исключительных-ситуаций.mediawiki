@@ -30,7 +30,7 @@
 
 === Диаграмма классов  ===
 
-[[https://github.com/Kesco-m/Kesco.WikiImages/blob/master/Kesco.Lib.Log/%D0%A0%D0%B8%D1%81%D1%83%D0%BD%D0%BE%D0%BA1.png]] 
+[[https://github.com/Kesco-m/Kesco.WikiImages/blob/master/Kesco.Lib.Log/KescoLogClassDiagram.png]] 
 
 На диаграмме представлены следующие классы: 
 
