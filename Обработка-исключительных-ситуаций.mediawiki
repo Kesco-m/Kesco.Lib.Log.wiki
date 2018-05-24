@@ -22,7 +22,7 @@
 
 == Описание проекта '''Кеsco.Log'''  ==
 
-Исходный код проекта расположен в SVN по адресу https://titan.kescom.com:8443/svn/common/Log. 
+Исходный код проекта расположен в GIT по адресу https://github.com/Kesco-m/Kesco.Lib.Log.git. 
 
 Проект написан в среде VS2003 на языке C#. 
 
